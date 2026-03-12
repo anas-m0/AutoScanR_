@@ -40,7 +40,7 @@ export default function App() {
 
           {/* Card 2: Site Web */}
           <a
-            href="https://site-auto-scan-r.vercel.app/"
+            href="https://site-auto-scan-r-v2.vercel.app/"
             target="_blank"
             rel="noopener noreferrer"
             className="group bg-white rounded-[2rem] p-10 shadow-[0_8px_30px_rgb(0,0,0,0.04)] hover:shadow-[0_20px_40px_rgb(0,156,184,0.12)] transition-all duration-300 border border-slate-100 hover:border-[#009cb8]/30 flex flex-col items-center text-center cursor-pointer transform hover:-translate-y-2"
