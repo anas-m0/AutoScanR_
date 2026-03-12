@@ -1,0 +1,5 @@
+{
+  "name": "AutoScanR Portal",
+  "description": "Portail de redirection vers l'interface de la borne et le site web de l'entreprise.",
+  "requestFramePermissions": []
+}
